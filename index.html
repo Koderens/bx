@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beziks - Alkol bazlı profesyonel beyaz tahta temizleme solüsyonu ve nanoteknolojik bez sistemleri.">
+    <title>Beziks | Kristal Netliğinde Eğitim Alanları</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome İkonları -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animasyon Kütüphanesi -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; background-color: #ffffff; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border-bottom: 1px solid rgba(0, 0, 0, 0.05); }
+        .gradient-text { background: linear-gradient(135deg, #1d4ed8, #7c3aed, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-mesh { background-color: #ffffff; background-image: radial-gradient(at 0% 0%, hsla(217,100%,97%,1) 0, transparent 50%), radial-gradient(at 50% 0%, hsla(225,100%,96%,1) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(210,100%,98%,1) 0, transparent 50%); }
+        .card-inner-shadow { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
+        .btn-premium { position: relative; overflow: hidden; transition: all 0.3s ease; }
+        .btn-premium::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transition: 0.5s; }
+        .btn-premium:hover::after { left: 100%; }
+        .pricing-card { border: 1px solid rgba(37, 99, 235, 0.1); background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(248,250,252,1) 100%); transition: transform 0.3s ease; }
+        .pricing-card:hover { transform: translateY(-10px); }
+        .price-disclaimer { font-size: 0.65rem; color: #94a3b8; font-style: italic; }
+        
+        /* Abuzer Hoca Özel Dokunuşu */
+        .formula-badge { 
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 4px 12px;
+            background: #f1f5f9;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 800;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .pricing-card:hover .formula-badge {
+            background: #fef2f2;
+            color: #ef4444;
+            border-color: #fecaca;
+        }
+        .secret-footer-note {
+            font-size: 10px;
+            color: #cbd5e1;
+            margin-top: 20px;
+            font-style: italic;
+            opacity: 0.4;
+            transition: opacity 0.3s;
+        }
+        .secret-footer-note:hover {
+            opacity: 1;
+            color: #94a3b8;
+        }
+
+        /* SSS Akordeon */
+        .faq-item { border-bottom: 1px solid #f1f5f9; }
+        .faq-question { cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 24px 0; transition: color 0.3s; }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.3s; }
+        .faq-item.active .faq-answer { max-height: 200px; padding-bottom: 24px; }
+        .faq-item.active .faq-question { color: #2563eb; }
+        .faq-item.active i { transform: rotate(180deg); color: #2563eb; }
+    </style>
+</head>
+<body class="text-slate-900 selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Navigasyon -->
+    <nav class="fixed w-full z-[100] glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-3 group cursor-pointer">
+                <div class="w-11 h-11 bg-blue-600 rounded-2xl flex items-center justify-center shadow-xl shadow-blue-200 group-hover:rotate-12 transition-transform duration-300">
+                    <i class="fa-solid fa-sparkles text-white text-lg"></i>
+                </div>
+                <div class="flex flex-col leading-none">
+                    <span class="text-2xl font-black tracking-tighter text-slate-900">BEZİKS</span>
+                    <span class="text-[10px] font-bold text-blue-600 tracking-[0.2em] uppercase">Professional</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-10 font-bold text-sm uppercase tracking-wider">
+                <a href="#ozellikler" class="text-slate-500 hover:text-blue-600 transition">Teknoloji</a>
+                <a href="#urunler" class="text-slate-500 hover:text-blue-600 transition">Koleksiyon</a>
+                <a href="#sss" class="text-slate-500 hover:text-blue-600 transition">SSS</a>
+                <a href="#iletisim" class="bg-blue-600 text-white px-8 py-3 rounded-2xl hover:bg-blue-700 transition shadow-lg shadow-blue-100 btn-premium">
+                    Teklif Al
+                </a>
+            </div>
+            
+            <button class="md:hidden text-2xl p-2"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Bölümü -->
+    <section class="hero-mesh pt-48 pb-32 px-6 relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-2xl text-slate-600 font-bold text-xs mb-8 shadow-sm">
+                    <span class="flex h-2 w-2 rounded-full bg-blue-600 animate-pulse"></span>
+                    2026 LABORATUVAR ONAYLI FORMÜL
+                </div>
+                <h1 class="text-7xl lg:text-8xl font-black leading-[0.95] mb-8 tracking-tighter">
+                    Görüşünüz <br><span class="gradient-text italic">Netleşsin.</span>
+                </h1>
+                <p class="text-xl text-slate-500 mb-12 max-w-lg leading-relaxed font-medium">
+                    Alkolün saf gücüyle optimize edilmiş Beziks, tahtalarınızdaki mürekkep hayaletlerini ve inatçı lekeleri saniyeler içinde tarihe gömer.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="#urunler" class="bg-slate-900 text-white px-12 py-5 rounded-[2rem] font-bold flex items-center gap-4 hover:bg-blue-600 transition-all duration-500 shadow-2xl">
+                        Koleksiyonu Gör <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative" data-aos="fade-left" data-aos-duration="1200">
+                <div class="relative z-10 rounded-[4rem] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.2)] border-[12px] border-white">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=1200" alt="Sınıf Ortamı" class="w-full h-[600px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ürünler Bölümü -->
+    <section id="urunler" class="py-32 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24" data-aos="fade-up">
+                <span class="text-blue-600 font-black uppercase tracking-[0.3em] text-xs">Beziks Premium</span>
+                <h2 class="text-5xl font-black mt-4 italic">Ürün Kataloğu</h2>
+                <p class="text-slate-400 mt-4 font-medium italic">"İtina ile hazırlanmış özel karışımlarımız."</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Ürün 1 -->
+                <div class="pricing-card p-10 rounded-[3.5rem] group" data-aos="fade-up">
+                    <div class="bg-white h-72 rounded-[2.5rem] mb-10 overflow-hidden relative card-inner-shadow">
+                         <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Beziks Başlangıç Seti">
+                    </div>
+                    <h4 class="text-3xl font-black mb-4 italic tracking-tighter">Starter Kit</h4>
+                    <ul class="space-y-4 mb-6 text-slate-500 font-medium">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-blue-600"></i> 1x 500ml Alkol Bazlı Solüsyon</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-blue-600"></i> 2x Profesyonel Nano Bez</li>
+                    </ul>
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-black text-blue-600 italic">₺349,00*</span>
+                        <span class="price-disclaimer">*Tahminidir, teklif alınız.</span>
+                    </div>
+                    <div class="formula-badge">
+                        <i class="fa-solid fa-flask-vial mr-2"></i> Formül: ABZ-2026-X
+                    </div>
+                </div>
+
+                <!-- Ürün 2 (Vurgulanmış) -->
+                <div class="bg-blue-600 p-10 rounded-[3.5rem] text-white shadow-2xl shadow-blue-200 relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-8 right-8 bg-white/20 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest">En Çok Satan</div>
+                    <div class="bg-white/10 h-72 rounded-[2.5rem] mb-10 overflow-hidden relative">
+                         <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover mix-blend-overlay" alt="Beziks Okul Paketi">
+                    </div>
+                    <h4 class="text-3xl font-black mb-4 italic tracking-tighter">School Bundle</h4>
+                    <ul class="space-y-4 mb-6 opacity-80 font-medium">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-white"></i> 5x 500ml Güçlü Solüsyon</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-white"></i> 10x Nano-Fiber Bez</li>
+                    </ul>
+                    <div class="flex flex-col mb-4">
+                        <span class="text-2xl font-black text-white italic">₺1.490,00*</span>
+                        <span class="text-[0.65rem] opacity-70 italic font-medium">*Tahminidir.</span>
+                    </div>
+                    <div class="inline-block py-1 px-3 bg-white/20 rounded-lg text-xs font-black">
+                        <i class="fa-solid fa-vial mr-2"></i> İTİNA İLE PAKETLENMİŞTİR
+                    </div>
+                </div>
+
+                <!-- Ürün 3 -->
+                <div class="pricing-card p-10 rounded-[3.5rem] group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white h-72 rounded-[2.5rem] mb-10 overflow-hidden relative card-inner-shadow">
+                         <img src="https://images.unsplash.com/photo-1585336139118-1200d7433075?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Beziks Endüstriyel Boy">
+                    </div>
+                    <h4 class="text-3xl font-black mb-4 italic tracking-tighter">Industrial Box</h4>
+                    <ul class="space-y-4 mb-6 text-slate-500 font-medium">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-blue-600"></i> 1x 5L Bidon Ekonomik Boy</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-blue-600"></i> Kimya bizim işimiz</li>
+                    </ul>
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-black text-blue-600 italic">₺2.150,00*</span>
+                        <span class="price-disclaimer">*Tahmini birim fiyattır.</span>
+                    </div>
+                    <div class="formula-badge">
+                        <i class="fa-solid fa-microscope mr-2"></i> Karışım: %100 Saf İtina
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS Bölümü -->
+    <section id="sss" class="py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-black italic tracking-tighter uppercase mb-4 text-slate-900">Merak Edilenler</h2>
+                <div class="w-20 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-2">
+                <!-- Soru 1 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question text-xl font-bold italic" onclick="toggleFAQ(this)">
+                        Beziks tahtaya zarar verir mi?
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer text-slate-500 font-medium leading-relaxed">
+                        Kesinlikle hayır. Formülümüz, beyaz tahtaların özel mine ve reçine tabakasına zarar vermeyecek şekilde, sadece yüzeydeki mürekkep bağlarını çözecek itina ile dengelenmiştir.
+                    </div>
+                </div>
+                <!-- Soru 2 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question text-xl font-bold italic" onclick="toggleFAQ(this)">
+                        Neden su yerine alkol bazlı solüsyon?
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer text-slate-500 font-medium leading-relaxed">
+                        Su, mürekkebi sadece dağıtır ve "hayalet izler" bırakır. Beziks'in alkol bazlı yapısı mürekkebi moleküler düzeyde parçalar ve anında buharlaşarak yüzeyi kristal netliğine kavuşturur.
+                    </div>
+                </div>
+                <!-- Soru 3 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question text-xl font-bold italic" onclick="toggleFAQ(this)">
+                        Formül X'in sırrı nedir?
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer text-slate-500 font-medium leading-relaxed">
+                        Ordinaryus Prof. Dr. Abuzer Kömürcü'nün özel laboratuvarında geliştirilen bu formül, piyasadaki en yüksek çözünürlük oranına sahiptir. Kimyasal saflığı ve buharlaşma dengesi "itina" ile ayarlanmıştır.
+                    </div>
+                </div>
+                <!-- Soru 4 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question text-xl font-bold italic" onclick="toggleFAQ(this)">
+                        Nano bezleri yıkamak gerekir mi?
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer text-slate-500 font-medium leading-relaxed">
+                        Evet, nano bezlerimiz uzun ömürlüdür. Kirlendiğinde ılık su ile elde yıkamanız yeterlidir. Tekrar kuruduğunda solüsyonu hapsetme yeteneğini kaybetmez.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-white text-center border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-3xl font-black mb-6 gradient-text italic tracking-tighter">BEZİKS</div>
+            <p class="max-w-md mx-auto text-slate-400 text-sm font-medium leading-relaxed italic">
+                Eğitimin her aşamasında kristal netliğinde çözümler sunan temizlik teknolojileri lideri.
+            </p>
+            
+            <div class="secret-footer-note">
+                <i class="fa-solid fa-user-tie mr-2"></i> 
+                Teknoloji Altyapısı: Ordinaryus Prof. Dr. Abuzer Kömürcü'nün "Özel Malzemeleri" ve İtinası ile Geliştirilmiştir.
+            </div>
+
+            <div class="pt-10 mt-10 border-t border-slate-50 text-[10px] font-bold text-slate-300 uppercase tracking-[0.3em]">
+                © 2026 Beziks Professional Clean • Made for Excellence
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({ once: true, duration: 1000 });
+
+        function toggleFAQ(element) {
+            const parent = element.parentElement;
+            const isActive = parent.classList.contains('active');
+            
+            // Diğerlerini kapat
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Tıklananı aç/kapat
+            if (!isActive) {
+                parent.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
